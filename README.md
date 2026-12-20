@@ -1,5 +1,7 @@
 # AI Agents Listing MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-nyyhao-aiagentslisting-mcp-d4d17c4c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-nyyhao-aiagentslisting-mcp-d4d17c4c)
+
 An MCP server for [AI Agents Listing](https://aiagentslisting.com), a directory of AI agents, MCP servers and agent skills. Your agent can search the directory, browse it by category, pricing and access model, see what is trending, find alternatives to a product and compare listings side by side.
 
 - **Remote:** `https://aiagentslisting.com/api/mcp` (Streamable HTTP). Read tools need no account and no API key.
